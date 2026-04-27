@@ -1,9 +1,0 @@
-2024-05-10|initial commit
-2024-05-10|add hero and navigation
-2024-05-10|implement project showcase
-2024-05-10|add experience section
-2024-05-10|add client testimonials
-2024-05-10|implement approach section and footer
-2024-05-11|add global and globe effects
-2024-05-17|optimize responsive design
-2024-10-29|update dependencies and readme
